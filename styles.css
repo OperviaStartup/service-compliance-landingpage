@@ -243,6 +243,16 @@ details[open] .faq-icon::after { transform: rotate(0); }
 .footer-links a:hover { color: white; }
 .footer-bottom { display: flex; justify-content: space-between; padding: 22px 0; border-top: 1px solid rgba(255,255,255,.1); color: #718098; font: .68rem "IBM Plex Mono", monospace; }
 
+.legal-header { padding-block: 12px; }
+.legal-main { max-width: 44rem; padding-block: clamp(36px, 8vw, 88px); }
+.legal-main h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); }
+.legal-main h2 { margin-block: 30px 8px; font-size: 1.25rem; }
+.legal-main p:not(.eyebrow), .legal-main li { line-height: 1.65; }
+.legal-main .legal-date { margin-top: 12px; color: var(--ink-muted); }
+.legal-main a { text-decoration: underline; text-underline-offset: 3px; }
+.legal-footer { padding-top: 0; }
+.legal-footer .footer-bottom { color: #c5ceda; }
+
 [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity 600ms cubic-bezier(.23,1,.32,1), transform 600ms cubic-bezier(.23,1,.32,1); }
 [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
 

@@ -10,6 +10,7 @@ Landing page estática y responsive para presentar Service Compliance, la propue
 - Alcance y limitaciones comunicados de forma transparente.
 - Secciones de Opervia, equipo, preguntas frecuentes y llamada a la acción.
 - Internacionalización ES/EN con preferencia persistida en `localStorage`.
+- Términos de uso del piloto académico accesibles desde el pie de página.
 - Navegación responsive, accesible y compatible con movimiento reducido.
 
 ## Estructura
@@ -20,6 +21,7 @@ Landing page estática y responsive para presentar Service Compliance, la propue
 │   ├── opervia-logo.png
 │   └── team/
 ├── index.html
+├── terminos.html
 ├── styles.css
 ├── script.js
 └── .github/workflows/pages.yml
